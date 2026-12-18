@@ -1,0 +1,402 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7ff;
+    color: #172554;
+}
+
+/* Navigation Bar */
+header {
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #172554;
+}
+
+.logo span {
+    color: #635bff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #635bff;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.login-btn,
+.signup-btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.login-btn {
+    color: #635bff;
+    border: 1px solid #635bff;
+}
+
+.signup-btn {
+    background: #635bff;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 480px;
+    padding: 75px 8%;
+    background: linear-gradient(120deg, #172554, #4338ca, #635bff);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #facc15;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #facc15;
+}
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e0e7ff;
+    margin-bottom: 30px;
+}
+
+.start-btn {
+    display: inline-block;
+    background: #facc15;
+    color: #172554;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.start-btn:hover {
+    background: #fde047;
+}
+
+/* Hero Card */
+.hero-card {
+    background: white;
+    color: #172554;
+    padding: 30px;
+    border-radius: 18px;
+    width: 310px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.quiz-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero-card h2 {
+    margin-bottom: 12px;
+}
+
+.hero-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.stats h3 {
+    color: #635bff;
+}
+
+.stats p {
+    font-size: 13px;
+}
+
+/* Categories Section */
+.categories {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.categories h2,
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(99, 91, 255, 0.15);
+}
+
+.category-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.category-card h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: #64748b;
+    line-height: 1.6;
+    min-height: 75px;
+}
+
+.category-card button {
+    background: #635bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.category-card button:hover {
+    background: #4338ca;
+}
+
+/* About Section */
+.about {
+    background: #e0e7ff;
+    padding: 60px 12%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #475569;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+}
+/* LOGIN AND REGISTRATION PAGE */
+
+.login-section {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #eef2ff;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.10);
+}
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-heading h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-heading p {
+    color: #64748b;
+}
+
+.login-tabs {
+    display: flex;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.login-tabs button {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+    color: #64748b;
+}
+
+.login-tabs button.active {
+    color: #635bff;
+    border-bottom: 3px solid #635bff;
+    font-weight: bold;
+}
+
+.login-container label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.login-container input:focus {
+    border-color: #635bff;
+}
+
+.form-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: #635bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-btn:hover {
+    background: #4338ca;
+}
+
+#message {
+    text-align: center;
+    margin-top: 18px;
+    font-weight: 600;
+}
