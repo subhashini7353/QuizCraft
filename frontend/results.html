@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizCraft - Quiz Results</title>
+
+    <link rel="stylesheet" href="css/results.css">
+</head>
+
+<body>
+
+    <div class="results-container">
+
+        <h1>QuizCraft</h1>
+
+        <h2>Quiz Completed!</h2>
+
+        <p class="subtitle">
+            Here is your quiz performance.
+        </p>
+
+        <div class="score-card">
+
+            <h3>Your Score</h3>
+
+            <div class="score-circle">
+                <span id="percentage">80%</span>
+            </div>
+
+            <h2 id="performance">Great Job!</h2>
+
+            <p id="score">8 / 10</p>
+
+        </div>
+
+        <div class="details">
+
+            <div class="detail-card">
+                <h3 id="correct">8</h3>
+                <p>Correct Answers</p>
+            </div>
+
+            <div class="detail-card">
+                <h3 id="incorrect">2</h3>
+                <p>Incorrect Answers</p>
+            </div>
+
+            <div class="detail-card">
+                <h3 id="total">10</h3>
+                <p>Total Questions</p>
+            </div>
+
+        </div>
+
+        <button onclick="restartQuiz()">
+            Restart Quiz
+        </button>
+
+        <button class="home-btn" onclick="goHome()">
+            Back to Home
+        </button>
+
+        <button id="historyBtn">
+            View Previous Results
+        </button>
+
+        <section id="historySection" hidden>
+
+    <h2>Previous Quiz Results</h2>
+
+    <div id="historySummary"></div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Quiz Name</th>
+                <th>Score</th>
+                <th>Percentage</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+
+        <tbody id="historyBody">
+        </tbody>
+    </table>
+
+</section>
+
+    </div>
+
+    <script src="js/results.js"></script>
+
+</body>
+</html>
