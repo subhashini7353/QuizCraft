@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizCraft</title>
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div id="welcome-screen">
+            <h1>Welcome to QuizCraft!</h1>
+<p>Test your knowledge and have fun!</p>
+            <p>Test your knowledge with our quiz!</p>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" style="display:none;">
+            <p id="question-count"></p>
+            <div class="progress-container">
+    <div id="progress-bar"></div>
+</div>
+            <h2 id="question">Question appears here</h2>
+
+            <div id="options"></div>
+            <p id="feedback"></p>
+
+            <button id="next-btn" onclick="nextQuestion()">
+                Next
+            </button>
+        </div>
+
+        <div id="result-screen" style="display:none;">
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+            <button onclick="location.reload()">Play Again</button>
+        </div>
+
+    </div>
+
+    <script src="js/quiz.js"></script>
+<footer>
+    <p>© 2026 QuizCraft | Learn and Have Fun!</p>
+</footer>
+</body>
+</html>
