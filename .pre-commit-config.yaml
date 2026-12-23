@@ -3,6 +3,6 @@ repos:
     hooks:
       - id: javascript-syntax
         name: Check JavaScript Syntax
-        entry: node --check script.js
+        entry: node --check scripts/script.js
         language: system
-        files: '\.js$'
+        files: '^scripts/.*\.js$'
