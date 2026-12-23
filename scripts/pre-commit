@@ -1,0 +1,19 @@
+#!/bin/bash
+
+echo "Running QuizCraft Pre-Commit Quality Check..."
+
+FILES=$(git diff --cached --name-only --diff-filter=ACM -- '*.js')
+
+for FILE in $FILES
+do
+    echo "Checking $FILE..."
+
+    if ! git show ":$FILE" | node --check; then
+        echo "ERROR: JavaScript syntax error in $FILE"
+        echo "Commit blocked. Fix the errors first."
+        exit 1
+    fi
+done
+
+echo "All checks passed!"
+exit 0
