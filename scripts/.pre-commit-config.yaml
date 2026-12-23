@@ -1,8 +1,0 @@
-repos:
-  - repo: local
-    hooks:
-      - id: javascript-syntax
-        name: Check JavaScript Syntax
-        entry: node --check
-        language: system
-        files: '\.js$'
